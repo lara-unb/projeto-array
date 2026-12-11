@@ -10,7 +10,7 @@ Programa em C que inicializa um array de números inteiros e percorre seus eleme
 | | |
 |---|---|
 | **Contexto no LARA** | disciplina ou estudo introdutório de programação em C |
-| **Responsável** | seu nome e contato |
+| **Responsável** | clarisse |
 | **Situação** | ativo |
 | **Trabalho relacionado** | não se aplica |
 
